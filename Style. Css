@@ -1,0 +1,9 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background-color: #f0f2f5; font-family: sans-serif; display: flex; justify-content: center; }
+.app-container { width: 100%; max-width: 480px; background: #fff; min-height: 100vh; position: relative; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+header { background: #1a73e8; color: white; padding: 15px; text-align: center; font-size: 22px; font-weight: bold; }
+.search-section { padding: 10px; }
+.search-section input { width: 100%; padding: 10px; border-radius: 20px; border: 1px solid #ddd; outline: none; }
+.card { display: flex; padding: 15px; border-bottom: 1px solid #eee; align-items: center; }
+.card img { border-radius: 10px; margin-right: 15px; width: 80px; height: 80px; }
+.bottom-nav { position: fixed; bottom: 0; width: 100%; max-width: 480px; background: #fff; display: flex; justify-content: space-around; padding: 15px 0; border-top: 1px solid #ddd; }
